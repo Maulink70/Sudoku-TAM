@@ -17,5 +17,11 @@
         { "key": "X-Frame-Options", "value": "DENY" }
       ]
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "ccr-*": false,
+      "claude/*": false
+    }
+  }
 }
